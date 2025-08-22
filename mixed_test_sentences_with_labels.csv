@@ -1,0 +1,22 @@
+text,GroundTruth
+"I love this bootcamp, it’s amazing!",POSITIVE
+"This is the worst experience ever.",NEGATIVE
+"The weather is okay, nothing special.",NEUTRAL
+"She did a fantastic job on her project.",POSITIVE
+"I really dislike the way things turned out.",NEGATIVE
+"I am going to the store tomorrow.",NEUTRAL
+"Today has been a wonderful day.",POSITIVE
+"The service was terrible and slow.",NEGATIVE
+"The book is on the table.",NEUTRAL
+"The meal was delicious and well prepared.",POSITIVE
+"He failed his exam again, so disappointing.",NEGATIVE
+"It might rain later in the evening.",NEUTRAL
+"I’m so proud of what we accomplished!",POSITIVE
+"This product completely broke after one use.",NEGATIVE
+"We are watching a movie tonight.",NEUTRAL
+"She is such a kind and supportive friend.",POSITIVE
+"That was the most boring lecture I’ve ever attended.",NEGATIVE
+"The train arrives at 7 o’clock.",NEUTRAL
+"Winning that award made me so happy!",POSITIVE
+"My phone battery dies so quickly, it’s frustrating.",NEGATIVE
+"She lives in Cape Town.",NEUTRAL
